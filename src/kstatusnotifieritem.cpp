@@ -710,10 +710,7 @@ bool KStatusNotifierItemPrivate::checkVisibility(QPoint pos, bool perform)
     } else if (QGuiApplication::platformName() == QLatin1String("xcb")) {
         if (KWindowSystem::isPlatformX11()) {
             const KWindowInfo info1(associatedWindow->winId(), NET::XAWMState | NET::WMState | NET::WMDesktop);
-            QListIterator<WId> it(KX11Extras::stackingOrder());
-            it.toBack();
-            while (it.hasPrevious()) {
-                WId id = it.previous();
+            for (const auto id : std::views::reverse(KX11Extras::stackingOrder())) {
                 if (id == associatedWindow->winId()) {
                     break;
                 }
