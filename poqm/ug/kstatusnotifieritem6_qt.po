@@ -13,17 +13,17 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: kstatusnotifieritem.cpp:518 kstatusnotifieritem.cpp:1146
+#: kstatusnotifieritem.cpp:518 kstatusnotifieritem.cpp:1143
 msgctxt "KStatusNotifierItem|@action:inmenu"
 msgid "&Minimize"
 msgstr "كىچىكلەت(&M)"
 
-#: kstatusnotifieritem.cpp:884
+#: kstatusnotifieritem.cpp:881
 msgctxt "KStatusNotifierItem|@action:inmenu"
 msgid "Quit"
 msgstr "چىكىن"
 
-#: kstatusnotifieritem.cpp:1143
+#: kstatusnotifieritem.cpp:1140
 msgctxt "KStatusNotifierItem|@action:inmenu"
 msgid "&Restore"
 msgstr "ئەسلىگە كەلتۈر(&R)"
