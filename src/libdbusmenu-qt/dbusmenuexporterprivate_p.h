@@ -32,9 +32,9 @@ public:
     DBusMenuExporterDBus *m_dbusObject = nullptr;
 
     QMenu *m_rootMenu = nullptr;
-    QHash<QAction *, QVariantMap> m_actionProperties;
+    QHash<QObject *, QVariantMap> m_actionProperties;
     QMap<int, QAction *> m_actionForId;
-    QMap<QAction *, int> m_idForAction;
+    QMap<QObject *, int> m_idForAction;
     int m_nextId;
     uint m_revision;
     bool m_emittedLayoutUpdatedOnce;

@@ -196,9 +196,8 @@ void DBusMenuExporterPrivate::addAction(QAction *action, int parentId)
  */
 void DBusMenuExporterPrivate::removeActionInternal(QObject *object)
 {
-    QAction *action = static_cast<QAction *>(object);
-    m_actionProperties.remove(action);
-    int id = m_idForAction.take(action);
+    m_actionProperties.remove(object);
+    int id = m_idForAction.take(object);
     m_actionForId.remove(id);
 }
 
